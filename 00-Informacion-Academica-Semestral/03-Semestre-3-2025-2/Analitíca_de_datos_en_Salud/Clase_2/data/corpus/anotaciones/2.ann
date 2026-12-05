@@ -1,0 +1,18 @@
+T1	FECHA 31 42	14-ene-2023
+T2	MEDICAMENTO 240 252	Bicalutamida
+T4	CANCER 146 164	cáncer de próstata
+T5	MEDICAMENTO 287 308	Acetato de goserelina
+T6	MEDICAMENTO 876 884	losartan
+T7	CANCER 919 933	ca de próstata
+T8	CIRUGIA 1098 1131	adenomectomia de próstata abierta
+T9	FECHA 1133 1137	2012
+T10	TRATAMIENTO 1196 1213	radioterapia IMRT
+T12	TRATAMIENTO 375 393	radioterapia local
+T13	CANCER 905 911	Cáncer
+T14	CANCER 59 75	metástasis Oseas
+T15	TRATAMIENTO 204 220	bloqueo hormonal
+T3	DOSIS 253 257	50mg
+T11	DOSIS 309 315	10.8mg
+T16	TRATAMIENTO 1060 1072	homeopáticos
+T17	CIRUGIA 1141 1173	cirugía manguito rotador derecho
+T18	BIOMARCADOR 1473 1483	Creatinina

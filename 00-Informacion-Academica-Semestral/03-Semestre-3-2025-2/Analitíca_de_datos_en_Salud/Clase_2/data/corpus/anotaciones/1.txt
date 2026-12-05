@@ -1,0 +1,38 @@
+Fecha: 2023-01-13  10:57:00.842. 	
+
+c61x: TUMOR MALIGNO DE LA PROSTATA.	
+
+Paciente remitido con dx ADENOCARCINOMA DE PROSTATA.
+
+Gleason 4+4, ct2nxm0 PSAI: 7,24 ng/ml.
+
+
+Adenomectomia abierta en 2012 patología benigna.
+
+
+Refiere por dolor pélvico continuo consulto de nuevo a su EPS por lo que le fue solicitado PSA que se reporto elevado con valor descrito.
+
+Paciente remitido con dx Adenocarcinoma de próstata Gleason 4+4, ct2nxm0 PSAI: 7,24 ng/ml..
+
+Iniciando estudios que finalizan en el DX.
+
+PSAI: 7,24 ng/ml tomado el 17-05-2022.
+
+RNM de próstata multiparamétrica (17-ago-2022):
+
+Próstata 42cc. Tamaño residual 38x45 x47 mm.
+
+Adenomectomia abierta en 2012 patología benigna.
+
+
+Lesión periférica posteromedial y posterolateral derecha 13.5 x 8.5 mm y apex pi-rads 4.
+
+resto normal.
+
+Biopsia de próstata (fvl) 22fq-33041 (20-dic-2022):
+
+Lóbulo derecho: adenocarcinoma, Gleason 4+4, compromiso 4/6 cilindros. Sin invasión perineural ni extensión extraprostatica.
+
+Lóbulo izquierdo: negativo para malignidad.
+
+Adenomectomía abierta en 2012 patología benigna.

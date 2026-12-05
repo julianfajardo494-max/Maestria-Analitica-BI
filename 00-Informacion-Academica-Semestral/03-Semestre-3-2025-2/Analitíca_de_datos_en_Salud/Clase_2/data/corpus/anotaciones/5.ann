@@ -1,0 +1,20 @@
+T1	FECHA 7 17	2024-04-30
+T2	CANCER 44 72	TUMOR MALIGNO DE LA PROSTATA
+T3	CANCER 145 173	tumor maligno de la prostata
+T4	EDAD 133 140	64 años
+T5	FECHA 203 213	23/05/2024
+T6	EDAD 226 233	64 AÑOS
+T8	EDAD 370 377	64 años
+T9	CIRUGIA 382 404	prostatectomia abierta
+T10	CANCER 428 449	adenocarcinoma acinar
+T11	GLEASON 451 468	gleason 4 + 3 = 7
+T12	FECHA 570 580	06/12/2023
+T13	CANCER 604 625	Adenocarcinoma acinar
+T14	GLEASON 627 638	Gleason 3+4
+T15	EDAD 655 662	64 años
+T16	CANCER 667 700	Adenocarcinoma acinar de prostata
+T17	GLEASON 702 713	Gleason 3+4
+T18	EDAD 777 784	64 años
+T19	CIRUGIA 789 811	prostatectomia abierta
+T20	CANCER 834 855	Adenocarcinoma acinar
+T21	GLEASON 857 874	gleason 4 + 3 = 7
