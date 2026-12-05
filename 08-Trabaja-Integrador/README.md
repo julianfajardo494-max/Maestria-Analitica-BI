@@ -31,7 +31,7 @@ Diseñar, auditar y evaluar bajo **CRISP-DM** y los lineamientos **TRIPOD+AI** u
 **Criterios fijados *a priori*:**
 * **Unidad estricta de partición:** el sujeto (`subject_id`), prohibiendo que cortes de un mismo individuo aparezcan en entrenamiento y prueba.
 * **Criterio operativo principal:** **Exactitud Balanceada (`BA`)** en umbral fijo $\tau = 0.5$ (penaliza el colapso hacia la clase mayoritaria).
-* **Inferencia libre de umbral:** **`AUC-ROC`** con intervalos de confianza al $95\,\%$ ($\text{IC}_{95\,\%}$) por *bootstrap* estratificado de sujetos ($2\,000$ remuestras), pruebas de permutación ($1\,000$ iteraciones) y contrastes pareados $\Delta\text{AUC}$ con ajuste de Holm–Bonferroni.
+* **Inferencia libre de umbral:** `AUC-ROC` con intervalos de confianza al 95% (*IC* 95%) por *bootstrap* estratificado de sujetos ($2\,000$ remuestreos), pruebas de permutación ($1\,000$ iteraciones) y contrastes pareados $\Delta\text{AUC}$ con ajuste de Holm–Bonferroni.
 * **Comparadores obligatorios contra confusores:** control técnico de conteo/volumen/superficie ($24$ vars.), referencia no anatómica de intensidad global ($24$ estadísticos) y línea base geométrica/PCA ($80$ descriptores).
 
 ---
