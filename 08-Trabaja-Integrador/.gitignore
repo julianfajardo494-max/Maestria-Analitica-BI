@@ -1,0 +1,39 @@
+# Datos clínicos y neuroimágenes protegidas (Ley 1581 de 2012 / CEC)
+data/
+datos/
+raw/
+ENFERMOS/
+SANOS/
+COHORTE_76/
+*.tt.gz
+*.fz
+*.fib.gz
+*.nii
+*.nii.gz
+*_tract_stat*.txt
+
+# Salidas comprimidas, microdatos por sujeto, tensores y modelos entrenados
+Salidas/
+models/
+cache/
+*.zip
+*.npy
+*.npz
+*.h5
+*.keras
+*.joblib
+*.pkl
+
+# Temporales y respaldos locales
+.ipynb_checkpoints/
+__pycache__/
+*.tmp
+gemini-code-*.md
+*.joblib
+*.pkl
+
+# Temporales y respaldos locales
+.ipynb_checkpoints/
+__pycache__/
+*.tmp
+gemini-code-*.md
